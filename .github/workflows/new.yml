@@ -1,0 +1,43 @@
+# This is a YAML document
+---
+# Simple key-value pairs (mappings)
+name: John Doe
+age: 30
+isStudent: false
+gpa: 3.85
+
+# A list (sequence) of items
+skills:
+  - Python
+  - JavaScript
+  - YAML
+
+# A list of objects
+projects:
+  - title: Website Redesign
+    status: In Progress
+    team:
+      - Alice
+      - Bob
+  - title: Mobile App Development
+    status: Completed
+    releaseDate: 2024-12-15
+
+# Nested structure
+address:
+  street: 123 Main St
+  city: Anytown
+  zipCode: 12345
+
+# Multi-line string (folded style)
+notes: >
+  This is a multi-line
+  string that will be
+  folded into a single line
+  when parsed.
+
+# Another multi-line string (literal style)
+description: |
+  This is a literal block string.
+  Newlines are preserved.
+  Indentation is significant.
